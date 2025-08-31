@@ -1,4 +1,7 @@
-## Hi there 👋
+## 👋 Hi, Freednel here !
+**`📚 Student-Engineer 3A IA2R - Polytech Nancy | 🤖 Robotics passionate`**
+
+My name is Freednel GBAGUIDI. I love maths, physics and robots. I want to create a better world, a world where people and robots collaborate together, making life easier and more enjoyable for everyone 😄.
 
 <!--
 **FreedGB/FreedGB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
